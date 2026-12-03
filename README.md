@@ -68,3 +68,9 @@ This repository holds conceptual and institutional design documents. It is not l
 ## Citing / 引用
 
 If you quote or republish, please credit the author and this repository. 如引用或转载，请注明作者与本仓库出处。
+
+## License / 许可证
+
+This work is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+本作品采用 [知识共享署名 4.0 国际许可协议 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 进行许可。
