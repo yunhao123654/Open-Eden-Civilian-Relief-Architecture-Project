@@ -53,11 +53,11 @@ On this foundation the design further includes full-cycle medical security, depa
 
 ## Documents / 文档
 
-| Edition / 版本 | File / 文件 |
-|---|---|
-| 中文版 (Chinese) | 中文版-开放式“伊甸园”民间救助架构项目.docx |
-| 中英对照版 (Chinese-English) | 中英文版-开放式“伊甸园”民间救助架构项目.docx |
-| English | 英文版-Open Eden Civilian Relief Architecture Project.docx |
+| Edition / 版本 | DOCX | PDF |
+|---|---|---|
+| 中文版 (Chinese) | 中文版-开放式“伊甸园”民间救助架构项目.docx | [PDF](<中文版-开放式“伊甸园”民间救助架构项目.pdf>) |
+| 中英对照版 (Chinese-English) | 中英文版-开放式“伊甸园”民间救助架构项目.docx | [PDF](<中英文版-开放式“伊甸园”民间救助架构项目.pdf>) |
+| English | 英文版-Open Eden Civilian Relief Architecture Project.docx | [PDF](<英文版-Open Eden Civilian Relief Architecture Project.pdf>) |
 
 ## Scope and disclaimer / 范围与声明
 
